@@ -144,5 +144,5 @@ def main():
         print("No statistics to display.")
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     main()
